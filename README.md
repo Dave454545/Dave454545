@@ -25,6 +25,7 @@ I am looking for a **funded PhD position** and I am available immediately.
 | Green heuristic + migration | 14.0 Wh | -52% |
 | NSGA-II | 19.9 Wh | -32% |
 
+- [**Research summary (PDF, 2 pages)**](https://davidportfolio.kreativacademy.com/Research_Summary_David_Coulibaly.pdf)
 - [Method, results and limits](https://github.com/Dave454545/green-aware-osm-lab)
 - [Research page](https://davidportfolio.kreativacademy.com/research)
 - [Thesis (PDF, in French, with an English abstract)](https://davidportfolio.kreativacademy.com/Memoire_PFE_David_Coulibaly.pdf)

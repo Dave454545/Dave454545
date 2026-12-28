@@ -14,7 +14,7 @@ Ingénieur d'État en Réseaux Intelligents et Cybersécurité (ENSA Khouribga, 
 
 I am looking for a **funded PhD position** and I am available immediately.
 
-**Topics:** energy-aware orchestration, placement and migration of Kubernetes network functions, Cloud-Edge networks (NFV, 5G/6G), network and cloud security.
+**Topics:** energy-aware orchestration, placement and migration of Kubernetes network functions, Cloud-Edge networks (NFV, 5G/6G), distributed infrastructure, resilience, network and cloud security. I am open to related subjects.
 
 **Final-year thesis, LAAS-CNRS (SARA team), 2026.** Can an orchestrator place network services where renewable energy is available? I added energy monitoring and migration between clusters to ETSI Open Source MANO v19, then integrated and tested the team's placement algorithms on six physical servers of Grid'5000.
 
